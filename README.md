@@ -1,7 +1,7 @@
 # ⚛️ AI-Powered Interactive Quantum Algorithm Learning Platform
 ### Smart India Hackathon (SIH 2026) | Team: Gitwolves
 
-An interactive, multi-framework educational web platform designed to bridge abstract quantum mechanics and practical quantum computing. Built strictly according to the Smart India Hackathon official delivery guidelines, the platform combines an intuitive visual circuit designer, real-time multi-framework simulation (Qiskit, PennyLane, Cirq), interactive 3D state visualization (Three.js Bloch Sphere), and an embedded AI Quantum Tutor powered by hybrid Retrieval-Augmented Generation (RAG).
+An interactive, multi-framework educational web platform designed to bridge abstract quantum mechanics and practical quantum computing. Built strictly according to the Smart India Hackathon official delivery guidelines, the platform combines an intuitive visual circuit designer, real-time multi-framework simulation (Qiskit, PennyLane, Cirq), interactive 3D state visualization (Three.js Bloch Sphere), and an embedded AI Quantum Tutor powered by the hybrid Retrieval-Augmented Generation (RAG).
 
 ---
 
